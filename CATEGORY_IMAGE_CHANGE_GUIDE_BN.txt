@@ -1,0 +1,49 @@
+PASSUS — FIND YOUR FIT CATEGORY IMAGE CHANGE GUIDE (বাংলা)
+
+কোনো কোড না বদলে শুধু ছবি বদলানোর নিয়ম:
+
+১) ZIP extract করুন।
+২) PASSUS_Mobile_Menu_Selection_Visibility_Fixed/assets/ ফোল্ডার খুলুন।
+৩) নতুন ছবি ওই assets ফোল্ডারে রাখুন। Transparent background-সহ PNG বা WebP হলে সবচেয়ে ভালো।
+৪) index.html ফাইল Notepad / VS Code-এ খুলুন।
+৫) Ctrl + F চাপুন এবং `CATEGORY CARD PHOTOS` লিখে সার্চ করুন।
+৬) তার ঠিক নিচে `function home()`-এর ভেতরে FIND YOUR FIT সেকশনের পাঁচটি image path পাবেন।
+
+পাঁচটি ছবির path:
+
+Crocs:
+src="assets/crocs_ivory_rope.webp"
+
+Slippers:
+src="assets/women_black_crochet.webp"
+
+Sneakers:
+src="assets/men_samba.webp"
+
+Shoes:
+src="assets/khaki_warrior_shoes.webp"
+
+Heels:
+src="assets/women_glam_heel.webp"
+
+যেমন, Crocs-এর ছবি বদলাতে:
+- নতুন ছবি assets ফোল্ডারে রাখুন, ধরুন নাম দিলেন `my-new-crocs.webp`
+- index.html-এ Crocs card-এর এই অংশটি খুঁজুন:
+  src="assets/crocs_ivory_rope.webp"
+- সেটি বদলে লিখুন:
+  src="assets/my-new-crocs.webp"
+
+খেয়াল রাখবেন:
+- ছবির ফাইলটি assets ফোল্ডারের ভেতরেই রাখতে হবে।
+- ফাইলের নাম ও extension (webp/png/jpg) কোডে হুবহু লিখতে হবে।
+- একই নামের পুরোনো ফাইল replace করলেও নতুন ছবি দেখাবে।
+- শুধু category card-এর ছবি বদলাতে FIND YOUR FIT অংশের path বদলাবেন; Shop-এর product image বদলাতে হলে product data-র `image` path আলাদা করে বদলাতে হবে।
+- index.html এবং assets ফোল্ডারের অবস্থান/নাম একই রাখবেন।
+
+
+FEATURED HOME BANNER / HERO IMAGE পরিবর্তন:
+- Hero banner-এর নীল Samba ছবির path: assets/men_samba_blue.webp
+- নতুন ছবি assets ফোল্ডারে রাখুন।
+- index.html-এ Ctrl + F দিয়ে `men_samba_blue.webp` খুঁজুন।
+- `src="assets/men_samba_blue.webp"`-এর ফাইলের নাম আপনার নতুন ছবির নামে বদলে দিন।
+- Transparent PNG/WebP ব্যবহার করলে সবচেয়ে সুন্দর দেখাবে। ছবিটি CSS-এ contain করা আছে, তাই desktop ও mobile-এ পুরো জুতা দেখা যাবে।
